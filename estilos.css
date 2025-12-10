@@ -1,0 +1,14 @@
+div {width: 65%;}
+.capa {width: 36%; float: left; margin-right: 20px;}
+
+a:link, a:visited {text-decoration: none; color: darkblue;}
+a:hover {text-decoration: underline;}
+
+table {border-collapse: collapse; width: 50%; text-align: center;}
+td, th {border: 1px solid black;}
+
+body {font-family: system-ui; background-color: lightblue;}
+
+.monstro {background-color: #F7E39A;}
+.magia {background-color: #1D9E74;}
+.armadilha {background-color: #A654A0;}
